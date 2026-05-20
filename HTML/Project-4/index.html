@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title class="title">Student</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Student Portal</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Profile</a>
+      <a href="#">Courses</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Student Information</h2>
+      <article>
+        <h3>Kalid Tofik</h3>
+        <p>Kalid is Currently learning Front-End Web Developer, soon he will be Full-Stack Developer</p>
+      </article>
+      <p>Kalid want to become real developer who actually build useful Website or Application.</p>
+    </section>
+    <section>
+      <h2>Registration Form</h2>
+      <form action="">
+
+        <!--Name Field-->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="username" placeholder="Username"><br><br>
+
+        <!--Email Field-->
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="Email"><br><br>
+
+        <!--Password Field-->
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" placeholder="Password"><br><br>
+
+        <!--Age Field-->
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" min="1"><br><br>
+
+        <!--Gender Field-->
+        <label for="gender">Gender:</label>
+
+        <!--Male-->
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+
+        <!--Female-->
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+
+        <!--Custom-->
+        <input type="radio" name="gender" id="custom" value="custom">
+        <label for="custom">Custom</label><br><br>
+
+        <!--Skill Field-->
+        <label for="skill">Skills:</label>
+
+        <!--HTML-->
+        <input type="checkbox" name="skill" id="html" value="html">
+        <label for="html">HTML</label>
+
+        <!--CSS-->
+        <input type="checkbox" name="skill" id="css" value="css">
+        <label for="css">CSS</label>
+
+        <!--JS-->
+        <input type="checkbox" name="skill" id="js" value="css">
+        <label for="js">JavaScript</label><br><br>
+
+        <!--Country-->
+        <label for="country">Country:</label>
+
+      <select id="country" name="country">
+
+        <option value="afghanistan">Afghanistan</option>
+        <option value="albania">Albania</option>
+        <option value="algeria">Algeria</option>
+        <option value="argentina">Argentina</option>
+        <option value="australia">Australia</option>
+        <option value="austria">Austria</option>
+
+        <option value="bangladesh">Bangladesh</option>
+        <option value="belgium">Belgium</option>
+        <option value="brazil">Brazil</option>
+        <option value="canada">Canada</option>
+        <option value="china">China</option>
+
+        <option value="denmark">Denmark</option>
+        <option value="egypt">Egypt</option>
+        <option value="ethiopia">Ethiopia</option>
+        <option value="france">France</option>
+        <option value="germany">Germany</option>
+
+        <option value="india">India</option>
+        <option value="indonesia">Indonesia</option>
+        <option value="italy">Italy</option>
+
+        <option value="japan">Japan</option>
+        <option value="kenya">Kenya</option>
+
+        <option value="mexico">Mexico</option>
+        <option value="netherlands">Netherlands</option>
+        <option value="nigeria">Nigeria</option>
+
+        <option value="pakistan">Pakistan</option>
+        <option value="philippines">Philippines</option>
+        <option value="poland">Poland</option>
+
+        <option value="russia">Russia</option>
+        <option value="saudi-arabia">Saudi Arabia</option>
+        <option value="south-africa">South Africa</option>
+        <option value="south-korea">South Korea</option>
+        <option value="spain">Spain</option>
+
+        <option value="turkey">Turkey</option>
+
+        <option value="uae">United Arab Emirates</option>
+        <option value="uk">United Kingdom</option>
+        <option value="usa">United States</option>
+
+        <option value="vietnam">Vietnam</option>
+
+      </select>
+      <br><br>
+
+        <!--Comment-->
+        <label for="comment">Comment:</label>
+        <textarea rows="10" cols="50" name="comment" id="comment"></textarea><br><br>
+
+        <!--Submit-->
+        <label for="submit">Submit:</label>
+        <input type="submit" name="submit" id="submit">
+      </form>
+    </section>
+  </main>
+</body>
+</html>
+
